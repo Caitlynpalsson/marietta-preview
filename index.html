@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0D0F13">
+<meta name="robots" content="noindex, nofollow">
+<title>Marietta Plastic Surgery · Board-Certified Plastic Surgeons in Atlanta, GA</title>
+<meta name="description" content="Board-certified plastic surgeons Dr. Michael J. McNeel, Dr. Keith Hanna, Dr. Atanu Biswas, and Dr. Amy Strong serving Marietta, Woodstock, and greater Atlanta.">
+<meta property="og:title" content="Marietta Plastic Surgery · Board-Certified Plastic Surgeons in Atlanta, GA">
+<meta property="og:description" content="Board-certified plastic surgeons Dr. Michael J. McNeel, Dr. Keith Hanna, Dr. Atanu Biswas, and Dr. Amy Strong serving Marietta, Woodstock, and greater Atlanta.">
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/cormorant-500.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/cormorant-500i.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/cormorant-600.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/jost-400.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:500 600;font-style:normal;font-display:swap;src:url(fonts/jost-500.woff2) format("woff2")}
+
+:root{--r:18px;--btn-r:999px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans),system-ui,sans-serif;font-size:16px;line-height:1.65;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+h1,h2,h3,.stat b,.big-phone,.price b{font-family:var(--serif),Georgia,serif;font-weight:var(--serif-w,500);line-height:1.08;letter-spacing:var(--serif-ls,-.01em);font-variant-numeric:lining-nums}
+a{color:inherit}
+img{max-width:100%}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:var(--btn-r);background:var(--brand);color:var(--on-brand,#fff);text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--brand);transition:background .2s,transform .2s;text-align:center;line-height:1.25}
+.btn:hover{background:var(--brand-d);border-color:var(--brand-d);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:var(--on-brand,#fff)}
+header{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font-family:var(--serif),serif;font-size:19px;line-height:1.1;text-decoration:none;color:var(--ink)}
+.brand small{display:block;font-family:var(--sans),sans-serif;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav.links{display:none;gap:28px;font-size:14px}
+nav.links a{text-decoration:none;color:var(--muted)}
+nav.links a:hover{color:var(--brand)}
+.nav .short{display:inline}.nav .long{display:none}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
+.hero{padding:44px 0 64px;position:relative;overflow:hidden;background:var(--hero-bg,transparent)}
+.hero::before{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,var(--glow) 0,transparent 68%)}
+.hero-grid{display:grid;gap:36px;position:relative}
+.hero h1{font-size:clamp(40px,8.6vw,76px);margin:14px 0 18px}
+.hero h1 em{color:var(--brand);font-style:italic}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.creds{margin-top:22px;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.portrait{position:relative;justify-self:center;width:min(300px,76vw)}
+.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:var(--pr);border:1px solid var(--accent);opacity:.6}
+.portrait img{position:relative;display:block;width:100%;height:auto;border-radius:var(--pr);aspect-ratio:4/5;object-fit:cover;object-position:var(--pp,50% 20%);box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
+.portrait figcaption{position:relative;margin-top:30px;font-size:13px;color:var(--muted);text-align:center}
+.hero.dark{--muted:var(--dark-muted);color:#fff}
+.hero.dark h1 em{color:var(--accent)}
+.hero.dark .btn{background:var(--accent);border-color:var(--accent);color:var(--on-accent,#111)}
+.hero.dark .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.hero.dark .btn.ghost:hover{background:#fff;color:#111}
+.hero.dark .eyebrow{color:var(--accent)}
+.strip{background:var(--strip-bg);color:var(--strip-ink)}
+.strip-grid{display:grid;gap:0}
+.stat{padding:26px 4px;border-bottom:1px solid rgba(255,255,255,.14)}
+.stat:last-child{border-bottom:0}
+.stat b{display:block;font-size:44px;line-height:1;color:#fff}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--strip-muted);max-width:26em}
+section{padding:72px 0}
+.sec-head{max-width:40em;margin-bottom:36px}
+.sec-head h2{font-size:clamp(34px,6vw,52px);margin:10px 0 14px}
+.sec-head p{color:var(--muted)}
+.two{display:grid;gap:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.card h3{font-size:28px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px}
+.card blockquote{margin-top:14px;padding-left:16px;border-left:2px solid var(--accent);font-size:15px;color:var(--ink);font-style:italic}
+.card ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:15px;color:var(--ink)}
+.card li{padding-left:22px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:1px;background:var(--accent)}
+.services{background:var(--paper);border-block:1px solid var(--line)}
+.svc-list{display:grid;gap:0;grid-template-columns:1fr}
+.svc-list li{list-style:none;padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;font-size:16px}
+.svc-list li i{font-style:normal;font-family:var(--serif),serif;color:var(--accent);font-size:18px;min-width:26px}
+.photo-band{padding:0}
+.photo-band figure{position:relative}
+.photo-band img{display:block;width:100%;height:clamp(240px,42vw,520px);object-fit:cover;object-position:var(--band-pos,50% 40%)}
+.photo-band figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 0 22px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff;font-size:15px}
+.photo-band figcaption b{display:block;font-family:var(--serif),serif;font-weight:var(--serif-w,500);font-size:clamp(24px,4vw,36px);line-height:1.15}
+.feature{display:grid;gap:30px;align-items:center}
+.feature img{width:100%;max-width:360px;justify-self:center;border-radius:var(--r);box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
+.about-grid{display:grid;gap:36px}
+.about p{color:var(--muted);margin-bottom:16px}
+.about p.big{font-family:var(--serif),serif;font-size:clamp(25px,4.2vw,33px);line-height:1.25;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--brand)}
+.timeline{display:grid;gap:0}
+.timeline div{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.timeline b{display:block;font-weight:600;color:var(--ink)}
+.timeline span{color:var(--muted)}
+.mini{display:flex;gap:16px;align-items:center;margin-top:22px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.mini img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.mini p{margin:0;font-size:14px}
+.visit{background:var(--strip-bg);color:var(--strip-ink)}
+.visit .eyebrow{color:var(--accent-on-dark)}
+.visit h2{color:#fff}
+.visit-grid{display:grid;gap:30px}
+.visit p,.visit li{color:var(--strip-muted)}
+.big-phone{display:block;font-size:clamp(40px,9vw,64px);color:#fff;text-decoration:none;line-height:1.1;margin:6px 0 18px}
+.info{display:grid;gap:18px}
+.info div{border-top:1px solid rgba(255,255,255,.16);padding-top:14px;color:var(--strip-muted)}
+.info small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-on-dark);margin-bottom:4px}
+.info a{color:#fff;text-underline-offset:3px;overflow-wrap:anywhere}
+.visit .btn{background:#fff;color:var(--strip-bg);border-color:#fff}
+.visit .btn:hover{background:var(--accent-on-dark);border-color:var(--accent-on-dark)}
+.claim-cta{background:var(--bg);border-top:1px solid var(--line);text-align:center;padding:72px 0}
+.claim-cta h2{font-size:clamp(32px,5.5vw,48px);margin:10px 0 12px}
+.claim-cta p{color:var(--muted);max-width:34em;margin:0 auto 26px}
+footer{padding:30px 0 90px;font-size:13px;color:var(--muted)}
+footer .row{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+.sticky-call{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;box-shadow:0 12px 30px -10px rgba(0,0,0,.55)}
+@media(min-width:760px){
+ .nav .short{display:none}.nav .long{display:inline}.brand{font-size:22px}.brand small{font-size:10px;letter-spacing:.16em}
+ body{font-size:17px}
+ nav.links{display:flex}
+ .hero{padding:80px 0 96px}
+ .hero-grid{grid-template-columns:1.25fr .75fr;align-items:center;gap:60px}
+ .strip-grid{grid-template-columns:repeat(3,1fr);gap:40px}
+ .stat{border-bottom:0;border-right:1px solid rgba(255,255,255,.14);padding:38px 28px 38px 0}
+ .stat:last-child{border-right:0}
+ .two{grid-template-columns:1fr 1fr}
+ .svc-list{grid-template-columns:1fr 1fr;column-gap:56px}
+ .feature{grid-template-columns:.8fr 1.2fr;gap:60px}
+ .about-grid{grid-template-columns:1.1fr .9fr;gap:70px}
+ .visit-grid{grid-template-columns:1fr 1fr;gap:70px}
+ section{padding:100px 0}
+ .sticky-call{display:none}
+ footer{padding-bottom:34px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img{-webkit-user-drag:none;user-drag:none}
+.expired{display:none;min-height:100vh;place-items:center;text-align:center;padding:40px 20px}
+.expired h1{font-size:clamp(34px,6vw,54px);margin-bottom:14px}
+.expired p{color:var(--muted)}
+html.is-expired body>*{display:none!important}
+html.is-expired body>.expired{display:grid!important}
+html.is-expired body{-webkit-user-select:auto;user-select:auto}
+.eh-tag{position:fixed;left:12px;bottom:12px;z-index:40;font-family:var(--sans),sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:999px;padding:5px 11px;pointer-events:none;box-shadow:0 6px 18px -8px rgba(0,0,0,.35)}
+@media(max-width:759px){.eh-tag{left:10px;bottom:76px}}
+.eh-tag.claim-tag{bottom:12px}
+html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
+.eh-tag a{color:var(--brand);text-underline-offset:2px;pointer-events:auto}
+.eh-pop{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(15,15,20,.52);backdrop-filter:blur(3px)}
+.eh-pop.open{display:flex}
+.eh-card{position:relative;width:min(440px,100%);background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:38px 28px 30px;text-align:center;box-shadow:0 30px 70px -20px rgba(0,0,0,.45);color:var(--ink)}
+.eh-card .eyebrow{display:block;margin-bottom:10px}
+.eh-card h2{font-size:clamp(30px,6vw,38px);margin-bottom:12px}
+.eh-card p{color:var(--muted);font-size:15px;margin-bottom:22px}
+.eh-card .btn{width:100%;margin-top:10px}
+.eh-x{position:absolute;top:10px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:transparent;color:var(--muted);font-size:26px;line-height:1;cursor:pointer}
+.eh-x:hover{background:var(--line);color:var(--ink)}
+.eh-card .eh-secondary,.eh-card .eh-meet{display:inline-block;margin-top:16px;font-size:14px;color:var(--brand);text-underline-offset:3px}
+.eh-dot{color:var(--muted);font-size:14px}
+
+:root{--serif:"Cormorant Garamond";--sans:"Jost";--bg:#0D0F13;--paper:#151820;--ink:#F3EFE7;--muted:#AFA89D;--brand:#D4B47C;--brand-d:#B18F55;--accent:#DFC38E;--line:#252934;--strip-bg:#11141B;--strip-ink:#F3EFE7;--strip-muted:#AFA89D;--accent-on-dark:#DFC38E;--glow:#1D212B;--header-bg:rgba(13,15,19,.94);--pr:14px;--r:14px}
+.hero h1{font-size:clamp(38px,6vw,62px);line-height:1.05}.nav .btn{white-space:nowrap}.portrait img{aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}
+/* Meet our clinical team: round headshot row */
+.docs{padding:40px 0 44px;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.docs-head{text-align:center;margin-bottom:26px}
+.docs-head h2{font-size:clamp(28px,4.4vw,40px);margin-top:8px}
+.docs-row{list-style:none;display:grid;grid-template-columns:repeat(var(--dc-m,3),1fr);gap:22px 8px;justify-items:center;padding:0;margin:0}
+.docs-row li{width:100%}
+.doc{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.doc-ring{display:block;width:76px;height:76px;padding:3px;border-radius:50%;background:linear-gradient(145deg,var(--accent),var(--brand-d));box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .2s ease,box-shadow .2s ease}
+.doc-ring img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:var(--dp,50% 18%);border:3px solid var(--paper);background:var(--glow)}
+.doc b{font-weight:600;font-size:13px;line-height:1.3;text-align:center}
+.doc small{display:block;font-size:11px;color:var(--muted);text-align:center;line-height:1.3;margin-top:-6px}
+.doc:hover .doc-ring,.doc:focus-visible .doc-ring{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.doc:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:8px}
+@media(min-width:480px){.doc-ring{width:92px;height:92px}.doc b{font-size:14px}}
+@media(min-width:900px){.docs{padding:52px 0 56px}.docs-row{grid-template-columns:repeat(var(--dc,5),1fr);gap:26px 12px}.doc-ring{width:108px;height:108px;padding:4px}.doc-ring img{border-width:4px}.doc b{font-size:14px}}
+
+/* Dark obsidian surgical-editorial overrides */
+body{background:var(--bg);color:var(--ink)}
+header{background:var(--header-bg);border-bottom-color:var(--line)}
+.brand{color:var(--ink)}
+.brand small{color:var(--muted)}
+.links a{color:var(--muted)}
+.links a:hover{color:var(--accent)}
+.btn{background:var(--brand);color:#111216!important;font-weight:600;border-color:var(--brand)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#111216!important}
+.btn.ghost{background:transparent!important;color:var(--ink)!important;border:1px solid rgba(244,240,232,.3)!important}
+.btn.ghost:hover{border-color:var(--accent)!important;color:var(--accent)!important;background:rgba(216,186,130,.08)!important}
+.eyebrow{color:var(--accent)}
+.hero h1 em{color:var(--accent)}
+.portrait{border-color:var(--line);background:var(--paper)}
+.portrait figcaption{background:var(--paper);color:var(--muted);border-top:1px solid var(--line)}
+.card,.box,.price,.member,.svc li,.loc-card,.incl,.care{background:var(--paper);border-color:var(--line);color:var(--ink)}
+.strip{background:var(--strip-bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eh-tag{background:rgba(23,24,30,.94)!important;color:var(--ink)!important;border:1px solid var(--line)!important}
+.eh-tag a{color:var(--accent)!important}
+.eh-card{background:#17181E!important;color:#F4F0E8!important;border:1px solid #2C2E38!important}
+.eh-card h2,.eh-card h3{color:#F4F0E8!important}
+.eh-card p{color:#B8B1A6!important}
+.eh-x{color:#B8B1A6!important}
+.claim-hero{background:var(--bg)}
+.price b,.price-num{color:var(--ink)}
+.svc-list li,.svc-grid li,.pills li{background:var(--paper);border-color:var(--line);color:var(--ink)}
+footer{background:#0B0C0F;border-top-color:var(--line)}
+
+.team-grid{display:grid;gap:22px;grid-template-columns:repeat(2,1fr)}
+.member{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-align:center}
+.member img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}
+.member b{display:block;padding:14px 8px 2px;font-weight:600}
+.member small{display:block;padding:0 8px 16px;color:var(--muted);font-size:13px}
+.member.np{display:flex;flex-direction:column;justify-content:center;min-height:180px;background:var(--glow)}
+.member.np b{font-family:var(--serif),serif;font-size:26px;font-weight:500}
+.awards{display:flex;flex-wrap:wrap;gap:26px;align-items:center;justify-content:center;margin-top:8px}
+.awards img{height:120px;width:auto}
+.portrait.land{width:min(520px,92vw)}
+.portrait.land img{aspect-ratio:3/2}
+.hero-logo{display:block;height:54px;width:auto;margin-bottom:18px}
+@media(min-width:760px){.team-grid{grid-template-columns:repeat(var(--tc,5),1fr)}.team-grid.three{grid-template-columns:repeat(3,1fr)}}
+
+.eh-tag{background:rgba(23,24,30,.94)!important;color:var(--ink)!important;border:1px solid var(--line)!important}
+.eh-tag a{color:var(--accent)!important}
+.eh-card{background:#17181E!important;color:#F4F0E8!important;border:1px solid #2C2E38!important}
+.eh-card h2,.eh-card h3{color:#F4F0E8!important}
+.eh-card p{color:#B8B1A6!important}
+.eh-x{color:#B8B1A6!important}
+.strip{background:var(--strip-bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.claim-hero{background:var(--bg)}
+.price b,.price-num{color:#fff}
+.svc-list li,.svc-grid li,.pills li{background:var(--paper);border-color:var(--line);color:var(--ink)}
+.visit .btn{background:var(--brand);color:#0E1014;border-color:var(--brand)}
+.visit .btn:hover{background:var(--accent);border-color:var(--accent)}
+.btn{color:#0E1014}
+.btn.ghost{color:var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#0E1014}
+footer{background:#090A0D;border-top:1px solid var(--line)}
+
+</style>
+</head>
+<body>
+<div class="eh-tag"><span>Preview by Edit Haus</span> · <a href="https://the-edit-haus.com" target="_blank" rel="noopener">Meet the team</a></div>
+<div class="eh-pop" id="eh-pop" role="dialog" aria-modal="true" aria-labelledby="eh-title">
+ <div class="eh-card">
+  <button class="eh-x" id="eh-x" type="button" aria-label="Close">&times;</button>
+  <span class="eyebrow">Made for you by Edit Haus</span>
+  <h2 id="eh-title">Like what you see?</h2>
+  <p>This site was made for you, Marietta Plastic Surgery.</p>
+  <a class="btn" id="eh-call" href="#">Book a complimentary 15-minute call</a>
+  <a class="eh-secondary" id="eh-claim" href="claim/">Make it yours</a>
+  <span class="eh-dot"> · </span><a class="eh-meet" href="https://the-edit-haus.com" target="_blank" rel="noopener">Meet the team</a>
+ </div>
+</div>
+<div class="expired"><div><h1>This preview has expired.</h1><p>Contact Edit Haus to bring it back.</p></div></div>
+
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top">Marietta Plastic Surgery<small>Marietta & Woodstock, GA</small></a>
+  <nav class="links" aria-label="Main">
+   <a href="#providers">Surgeons</a>
+   <a href="#surgical">Surgery</a>
+   <a href="#medspa">Med Spa</a>
+   <a href="#about">Practice</a>
+   <a href="#visit">Offices</a>
+  </nav>
+  <a class="btn" href="tel:+17704250118"><span class="long">Call (770) 425-0118</span><span class="short">Call us</span></a>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow">Marietta & Woodstock, Georgia · Best of Cobb 2026</span>
+   <h1>Board-certified plastic surgery, <em>elevated for Atlanta.</em></h1>
+   <p class="lead">Four fellowship-trained plastic surgeons, Dr. Michael J. McNeel, Dr. Keith Hanna, Dr. Atanu Biswas, and Dr. Amy Strong, delivering refined facial, breast, and body surgery alongside a dedicated medical spa division.</p>
+   <div class="cta">
+    <a class="btn" href="tel:+17704250118">Request a Consultation · (770) 425-0118</a>
+    <a class="btn ghost" href="#providers">Meet our surgeons</a>
+   </div>
+   <p class="creds">4 Board-Certified Plastic Surgeons · 2 Metro Atlanta Offices · Best of Cobb 2026</p>
+  </div>
+  <figure class="portrait">
+   <img src="img/mcneel.jpg" width="800" height="1000" alt="Dr. Michael J. McNeel, MD of Marietta Plastic Surgery in Atlanta, GA">
+   <figcaption>Dr. Michael J. McNeel, MD · Board-Certified Plastic Surgeon</figcaption>
+  </figure>
+ </div>
+</div>
+
+<section class="docs" id="providers" aria-labelledby="providers-title" style="--dc:6;--dc-m:3">
+ <div class="wrap">
+  <div class="docs-head">
+   <span class="eyebrow">Surgeons & aesthetic providers</span>
+   <h2 id="providers-title">Four plastic surgeons and a dedicated clinical med spa team.</h2>
+  </div>
+  <ul class="docs-row">
+   <li><a class="doc" href="https://www.mariettaplasticsurgery.com/plastic-surgeons-atlanta/dr-michael-j-mcneel/" target="_blank" rel="noopener"><span class="doc-ring" style="--dp:50% 16%"><img src="img/mcneel.jpg" alt="Dr. Michael J. McNeel" loading="eager"></span><b>Dr. Michael J. McNeel</b><small>MD · Plastic Surgeon</small></a></li>
+   <li><a class="doc" href="https://www.mariettaplasticsurgery.com/plastic-surgeons-atlanta/dr-keith-hanna/" target="_blank" rel="noopener"><span class="doc-ring" style="--dp:50% 16%"><img src="img/hanna.jpg" alt="Dr. Keith Hanna" loading="eager"></span><b>Dr. Keith Hanna</b><small>MD · Plastic Surgeon</small></a></li>
+   <li><a class="doc" href="https://www.mariettaplasticsurgery.com/plastic-surgeons-atlanta/dr-atanu-biswas/" target="_blank" rel="noopener"><span class="doc-ring" style="--dp:50% 16%"><img src="img/biswas.jpg" alt="Dr. Atanu Biswas" loading="eager"></span><b>Dr. Atanu Biswas</b><small>MD · Plastic Surgeon</small></a></li>
+   <li><a class="doc" href="https://www.mariettaplasticsurgery.com/plastic-surgeons-atlanta/dr-amy-strong/" target="_blank" rel="noopener"><span class="doc-ring" style="--dp:50% 16%"><img src="img/strong.jpg" alt="Dr. Amy Strong" loading="eager"></span><b>Dr. Amy Strong</b><small>MD · Plastic Surgeon</small></a></li>
+   <li><a class="doc" href="https://www.mariettaplasticsurgery.com/meet-our-master-injector/" target="_blank" rel="noopener"><span class="doc-ring" style="--dp:50% 18%"><img src="img/natalie.jpg" alt="Natalie, PA-C" loading="eager"></span><b>Natalie, PA-C</b><small>Master Injector</small></a></li>
+   <li><a class="doc" href="https://www.mariettaplasticsurgery.com/meet-our-np/" target="_blank" rel="noopener"><span class="doc-ring" style="--dp:50% 16%"><img src="img/dani.jpg" alt="Dani Clark, FNP-C" loading="eager"></span><b>Dani Clark, FNP-C</b><small>Nurse Practitioner</small></a></li>
+  </ul>
+ </div>
+</section>
+
+<div class="strip">
+ <div class="wrap strip-grid">
+   <div class="stat"><b>4</b><span>Board-certified plastic surgeons specializing in face, breast, body, and reconstructive procedures</span></div>
+   <div class="stat"><b>2</b><span>Full-service Metro Atlanta offices conveniently located in Marietta and Woodstock</span></div>
+   <div class="stat"><b>Best of Cobb</b><span>2026 award-winning surgical practice with an accredited fellowship program</span></div>
+ </div>
+</div>
+
+<section id="surgical">
+ <div class="wrap">
+  <span class="eyebrow">Surgical specialties</span>
+  <h2>Precision plastic surgery tailored to your anatomy.</h2>
+  <p class="intro">From subtle facial rejuvenation to transformative breast and body procedures, every surgery is planned directly with your board-certified surgeon.</p>
+  <ul class="svc-list">
+   <li><b>Facial Plastic Surgery</b><span>Facelift, eyelid surgery, brow lift, rhinoplasty, oculoplasty, fat grafting, and Contour TRL laser resurfacing.</span></li>
+   <li><b>Breast Procedures</b><span>Breast augmentation, breast lift, reduction, explant, and Hidden Scar breast reconstruction.</span></li>
+   <li><b>Body Contouring</b><span>Tummy tuck, mommy makeover, awake liposuction, body lift, arm lift, and post-weight-loss sculpting.</span></li>
+   <li><b>Minimally Invasive & Hair</b><span>BodyTite, FaceTite, AccuTite, Renuvion skin tightening, and FUE hair transplantation.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section id="medspa" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+ <div class="wrap">
+  <span class="eyebrow">Medical spa division</span>
+  <h2>Non-surgical refinement led by medical providers.</h2>
+  <p class="intro">Complement your surgical care or refresh your look with zero downtime under Master Injector Natalie, PA-C and Nurse Practitioner Dani Clark, MSN, FNP-C.</p>
+  <ul class="svc-list">
+   <li><b>Neuromodulators</b><span>Botox, Dysport, and Daxxify expertly placed for smooth, rested, natural facial movement.</span></li>
+   <li><b>Dermal Fillers</b><span>Custom volume restoration and contour refinement for lips, cheeks, and jawline.</span></li>
+   <li><b>Morpheus8 & Skin Tightening</b><span>RF microneedling and non-surgical tightening for smoother tone and firmer skin.</span></li>
+   <li><b>Medical-Grade Skincare</b><span>Clinical skincare regimens curated to protect and extend your in-office results.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap about-grid">
+  <div>
+   <span class="eyebrow">Our practice</span>
+   <p class="big">Decades of surgical excellence across Marietta, Woodstock, and greater Atlanta.</p>
+  </div>
+  <div>
+   <p>Recognized as Best of Cobb 2026 and home to an esteemed plastic surgery fellowship program, Marietta Plastic Surgery combines four board-certified surgeons, dedicated patient care coordinators, and an integrated medical spa so every patient feels informed, cared for, and confident.</p>
+   <div class="chips"><span>4 Plastic Surgeons</span><span>Best of Cobb 2026</span><span>Fellowship Program</span><span>Marietta & Woodstock</span><span>Full Med Spa</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap visit-grid">
+  <div>
+   <span class="eyebrow">Schedule your consultation</span>
+   <h2>Two Metro Atlanta offices built around your comfort.</h2>
+   <a class="big-phone" href="tel:+17704250118">(770) 425-0118</a>
+   <p>Call our Marietta or Woodstock office directly or send a message online to schedule a private consultation with our surgical or med spa team.</p>
+   <div class="cta" style="margin-top:22px">
+    <a class="btn" href="https://www.mariettaplasticsurgery.com/contact-atlanta-plastic-surgery/" target="_blank" rel="noopener">Send Us a Message Online</a>
+   </div>
+  </div>
+  <div class="info">
+   <div><small>Marietta Office</small>823 Campbell Hill St NW, Marietta, GA 30060 · 770.425.0118</div>
+   <div><small>Woodstock Office</small>149 Towne Lake Pkwy, Woodstock, GA 30188 · 678.494.2380</div>
+   <div><small>Instagram</small>@mariettaplasticsurgery</div>
+   <div><small>Social</small><a href="https://www.instagram.com/mariettaplasticsurgery/" target="_blank" rel="noopener">@mariettaplasticsurgery</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="claim-cta">
+ <div class="wrap">
+  <span class="eyebrow">Built for Marietta Plastic Surgery</span>
+  <h2>Want this as your new website?</h2>
+  <p>We designed this custom preview specifically for your team. Hop on a complimentary 15-minute call with Caty and Hannah to walk through it and customize every detail.</p>
+  <a class="btn" href="claim/">See how to make it yours</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap"><div class="row"><span>Marietta Plastic Surgery</span><span>Preview concept by <a href="https://the-edit-haus.com" target="_blank" rel="noopener">Edit Haus</a></span></div></div>
+</footer>
+<a class="btn sticky-call" href="tel:+17704250118">Call (770) 425-0118</a>
+
+<script>
+(function(){
+  var EXPIRES_AT = new Date("2027-01-03T00:00:00-05:00");
+  if (new Date() >= EXPIRES_AT) { document.documentElement.classList.add("is-expired"); return; }
+  var BOOKING_URL = "mailto:edithausagency@gmail.com?subject=Book%20a%20call%20about%20my%20new%20website&body=Hi%20Caty%20and%20Hannah%2C%20I%27d%20love%20to%20chat.%20Good%20times%20for%20me%20are%3A%20";
+  var callBtn = document.getElementById("eh-call");
+  if (callBtn) callBtn.href = BOOKING_URL;
+  var pop = document.getElementById("eh-pop");
+  var closeBtn = document.getElementById("eh-x");
+  var shown = false;
+  function showPop(){ if (shown) return; shown = true; pop.classList.add("open"); }
+  if (closeBtn) closeBtn.addEventListener("click", function(){ pop.classList.remove("open"); });
+  if (pop) pop.addEventListener("click", function(e){ if (e.target === pop) pop.classList.remove("open"); });
+  window.addEventListener("scroll", function(){
+    if (!shown && window.scrollY > document.body.scrollHeight * 0.45) showPop();
+  }, {passive:true});
+  document.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+  document.addEventListener("dragstart", function(e){ e.preventDefault(); });
+  document.addEventListener("copy", function(e){ e.preventDefault(); });
+  if (!/^(localhost|127\.)/.test(location.hostname)) {
+    try { fetch("https://abacus.jasoncameron.dev/hit/edithaus-marietta-preview/home", {mode:"cors", keepalive:true}).catch(function(){}); } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>
